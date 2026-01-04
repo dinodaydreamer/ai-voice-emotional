@@ -1,0 +1,7 @@
+{
+  "name": "AI Voice Emotional Creator",
+  "description": "An advanced cinematic AI voice generation platform utilizing Gemini 2.5 for text-to-speech with emotional depth, regional Vietnamese accents, and real-time conversational capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
